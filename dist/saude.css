@@ -1,0 +1,5 @@
+.health-page .practice-hero .hero-photo{background-image:url('/assets/saude-hero.webp');background-position:65% center}
+.health-page .health-grid article:first-child{background:linear-gradient(145deg,#304a55,#203742);border-color:var(--gold);box-shadow:inset 0 3px 0 var(--gold)}
+.health-page .practice-steps li p{font-size:16px;line-height:1.55;margin:0;max-width:230px}
+.health-page .practice-steps h3{margin-bottom:8px}
+@media(max-width:640px){.health-page .practice-steps li p{max-width:none}.health-page .practice-steps li{align-items:start}.health-page .practice-hero .hero-photo{background-position:center}}

@@ -1,0 +1,15 @@
+.new-area .practice-hero .hero-photo{background-position:65% center}
+.new-area .area-service-grid article{display:flex;align-items:flex-start;gap:20px;min-height:150px}
+.new-area .area-service-grid article .icon{flex:0 0 46px}
+.new-area .area-service-grid h3{margin:0 0 10px}
+.new-area .area-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.previdenciario-page .area-service-grid article:first-child,.previdenciario-page .area-service-grid article:nth-child(2){border-color:var(--gold);background:linear-gradient(125deg,#304a55,#203742)}
+.imobiliario-page .welcome-grid{grid-template-columns:1.2fr .8fr}
+.imobiliario-page .area-service-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.imobiliario-page .area-service-grid article{display:block;min-height:200px}
+.imobiliario-page .area-service-grid h3{margin-top:16px}
+.consumidor-page .area-service-grid article:first-child{border-color:var(--gold);background:linear-gradient(125deg,#304a55,#203742)}
+.civil-page .area-service-grid article{border-radius:3px;border-left:3px solid var(--gold)}
+.new-area .practice-steps h3{font-size:clamp(17px,1.7vw,22px);line-height:1.35;max-width:230px}
+@media(max-width:850px){.imobiliario-page .welcome-grid{grid-template-columns:1fr}.imobiliario-page .area-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.new-area .area-service-grid,.imobiliario-page .area-service-grid{grid-template-columns:1fr}.new-area .area-service-grid article,.imobiliario-page .area-service-grid article{display:flex;min-height:0;gap:16px}.imobiliario-page .area-service-grid h3{margin-top:0}.new-area .practice-steps h3{max-width:none}.new-area .practice-hero .hero-photo{background-position:center}}
