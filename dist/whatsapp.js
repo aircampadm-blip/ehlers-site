@@ -1,5 +1,5 @@
-// Shared WhatsApp component. Temporary Oficina de Clientes number for testing; replace before launch.
-const ehlersContact = { whatsapp: '5519995942304', message: 'Olá! Gostaria de um auxílio jurídico.' };
+// Shared WhatsApp component. Official Ehlers Advocacia WhatsApp number.
+const ehlersContact = { whatsapp: '5519995176568', message: 'Olá! Gostaria de um auxílio jurídico.' };
 const whatsappMessages = {
   'familia-e-sucessoes': 'Olá! Gostaria de atendimento na área de Família e Sucessões.',
   'direito-a-saude': 'Olá! Gostaria de atendimento na área de Direito à Saúde.',
