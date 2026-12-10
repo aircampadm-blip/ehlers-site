@@ -1,5 +1,5 @@
 // Shared WhatsApp component. Official Ehlers Advocacia WhatsApp number.
-const ehlersContact = { whatsapp: '5519995176568', message: 'Olá! Gostaria de um auxílio jurídico.' };
+const ehlersContact = { whatsapp: '000000000', message: 'Olá! Gostaria de um auxílio jurídico.' };
 const whatsappMessages = {
   'familia-e-sucessoes': 'Olá! Gostaria de atendimento na área de Família e Sucessões.',
   'direito-a-saude': 'Olá! Gostaria de atendimento na área de Direito à Saúde.',
@@ -12,9 +12,9 @@ const whatsappPage = location.pathname.split('/').filter(Boolean)[0] || '';
 const whatsappMessage = whatsappMessages[whatsappPage] || ehlersContact.message;
 const whatsappReady = /^55[1-9]\d{9,10}$/.test(ehlersContact.whatsapp);
 const whatsappUrl = whatsappReady ? `https://wa.me/${ehlersContact.whatsapp}?text=${encodeURIComponent(whatsappMessage)}` : '';
-const whatsappPending = () => show('WhatsApp', 'O número oficial de WhatsApp da Ehlers Advocacia será confirmado antes da publicação definitiva.');
+const whatsappPending = () => show('WhatsApp', 'O atendimento pelo WhatsApp está temporariamente indisponível.');
 const formatWhatsApp = n => n.length === 13 ? `(${n.slice(2,4)}) ${n.slice(4,9)}-${n.slice(9)}` : `(${n.slice(2,4)}) ${n.slice(4,8)}-${n.slice(8)}`;
-document.querySelectorAll('[data-whatsapp-number]').forEach(el => el.textContent = formatWhatsApp(ehlersContact.whatsapp));
+document.querySelectorAll('[data-whatsapp-number]').forEach(el => el.textContent = whatsappReady ? formatWhatsApp(ehlersContact.whatsapp) : ehlersContact.whatsapp);
 document.querySelectorAll('a[data-whatsapp], a.button[href="#contato"]').forEach(link => {
   if (whatsappReady) { link.href = whatsappUrl; link.target = '_blank'; link.rel = 'noopener noreferrer'; }
   else link.addEventListener('click', event => { event.preventDefault(); whatsappPending(); });
